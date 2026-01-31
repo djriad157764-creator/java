@@ -32,7 +32,7 @@ while(i<friends.length){
 
 // -------------------for-of--------loop-----------
 for(let kk of num){
-    console.log(kk)
+    // console.log(kk)
 }
 for(let friend of friends){
     // console.log(friend)

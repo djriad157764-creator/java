@@ -5,33 +5,33 @@
 // change the value of the 2nd index element to jambura
 // console log the final array
 
-// let fruit = ["apple", "banana", "cherry", "date", "elderberry"];
-// console.log(fruit.length)
-// console.log(fruit[3]);
-// fruit[2]= "jambura";
-// console.log(fruit);
-// fruit.push("fig");
-// console.log(fruit);
-// fruit.pop();
-// console.log(fruit);
-// fruit.shift();
-// console.log(fruit);
-// fruit.unshift("avocado");
-// console.log(fruit);
+let fruit = ["apple", "banana", "cherry", "date", "elderberry"];
+console.log(fruit.length)
+console.log(fruit[3]);
+fruit[2]= "jambura";
+console.log(fruit);
+fruit.push("fig");
+console.log(fruit);
+fruit.pop();
+console.log(fruit);
+fruit.shift();
+console.log(fruit);
+fruit.unshift("avocado");
+console.log(fruit);
 
-// let fruit = ["apple", "banana", "cherry", "date", "elderberry"];
-// console.log(fruit[3]); // Output: cherry
+let fruit = ["apple", "banana", "cherry", "date", "elderberry"];
+console.log(fruit[3]); // Output: cherry
 
-// fruit[2] = "jambura";
-// console.log(fruit); // Output: ["apple", "banana", "jambura", "date", "elderberry"]
-// fruit.push("fig");
-// console.log(fruit); // Output: ["apple", "banana", "jambura", "date", "elderberry", "fig"]
-// fruit.pop();
-// console.log(fruit); // Output: ["apple", "banana", "jambura", "date", "elderberry"]
-// fruit.shift();
-// console.log(fruit); // Output: ["banana", "jambura", "date", "elderberry"]
-// fruit.unshift("avocado");
-// console.log(fruit); // Output: ["avocado", "banana", "jambura", "date", "elderberry"]
+fruit[2] = "jambura";
+console.log(fruit); // Output: ["apple", "banana", "jambura", "date", "elderberry"]
+fruit.push("fig");
+console.log(fruit); // Output: ["apple", "banana", "jambura", "date", "elderberry", "fig"]
+fruit.pop();
+console.log(fruit); // Output: ["apple", "banana", "jambura", "date", "elderberry"]
+fruit.shift();
+console.log(fruit); // Output: ["banana", "jambura", "date", "elderberry"]
+fruit.unshift("avocado");
+console.log(fruit); // Output: ["avocado", "banana", "jambura", "date", "elderberry"]
 
 // 2. Add or remove elements
 // Declare an array of 3 tourist destinations
@@ -40,14 +40,14 @@
 // Remove the last tourist destination you have added
 // // display the final array as output
 
-// let touristDestinations = ["Paris", "New York", "Tokyo"];
-// console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo"]
-// touristDestinations.push("london");
-// console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo", "london"]
-// touristDestinations.push("dubai", "sydney");
-// console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo", "london", "dubai", "sydney"]
-// touristDestinations.pop();
-// console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo", "london", "dubai"]
+let touristDestinations = ["Paris", "New York", "Tokyo"];
+console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo"]
+touristDestinations.push("london");
+console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo", "london"]
+touristDestinations.push("dubai", "sydney");
+console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo", "london", "dubai", "sydney"]
+touristDestinations.pop();
+console.log(touristDestinations); // Output: ["Paris", "New York", "Tokyo", "london", "dubai"]
 
 // 3. Checking Array Membership with ‘includes’
 // Instructions:
@@ -70,11 +70,11 @@
 
 // Print a message to the console indicating whether each variable is an array or not.
 
-// let var1 = [1, 2, 3];
-// let var2 = "Hello, World!";
-// let var3 = { name: "Alice", age: 30 };
-// let var4 = [true, false, true];
-// console.log(Array.isArray(var4));
+let var1 = [1, 2, 3];
+let var2 = "Hello, World!";
+let var3 = { name: "Alice", age: 30 };
+let var4 = [true, false, true];
+console.log(Array.isArray(var4));
 
 // 5. Combining Arrays
 // Instructions:
@@ -97,19 +97,19 @@ Free Drinks
     - Else Coke: 30tk
 */
 
-// let money = 500;
-// let burgerPrice = 400;
-// if (burgerPrice > 500) {
-//     console.log("You get a free Coke!");
-// } else {
-//     console.log("Coke costs 30tk.");
-// }
+let money = 500;
+let burgerPrice = 400;
+if (burgerPrice > 500) {
+    console.log("You get a free Coke!");
+} else {
+    console.log("Coke costs 30tk.");
+}
 
-/*** 
+ 
 
-BMI Calculator and Health Category
+// BMI Calculator and Health Category
 
-Create a JavaScript program that calculates the Body Mass Index (BMI) and assigns a health category based on the BMI value. Use nested if-else statements to determine the health category.
+// Create a JavaScript program that calculates the Body Mass Index (BMI) and assigns a health category based on the BMI value. Use nested if-else statements to determine the health category.
 
     - Calculate BMI using the formula: BMI = weight (kg) / (height (m))^2
     - BMI < 18.5, you are underweight.
@@ -117,28 +117,27 @@ Create a JavaScript program that calculates the Body Mass Index (BMI) and assign
     - BMI >=25 and BMI <= 29.9, you are overweight.
     - Otherwise, you are obese.
 
-*/
 
-// let weight = 80;
-// let height = 63;
-// let heightMiter = height * 0.0254;
+let weight = 80;
+let height = 63;
+let heightMiter = height * 0.0254;
 
-// let BMI = weight / (heightMiter * heightMiter)
+let BMI = weight / (heightMiter * heightMiter)
 
-// if(BMI >= 18.5 && BMI <=24.9){
-//     console.log("you are normal")
-// }
-// else if(BMI < 18.5){
-//     console.log("you are underweight")
-// }
-// else if(BMI >=25 && BMI <= 29.9){
-//     console.log("you are overweight")
-// }
-// else{
-//     console.log("you are obese")
-// }
+if(BMI >= 18.5 && BMI <=24.9){
+    console.log("you are normal")
+}
+else if(BMI < 18.5){
+    console.log("you are underweight")
+}
+else if(BMI >=25 && BMI <= 29.9){
+    console.log("you are overweight")
+}
+else{
+    console.log("you are obese")
+}
 
-// console.log(BMI)
+console.log(BMI)
 
 /***
 
@@ -150,27 +149,27 @@ Create a simple JavaScript program that takes a student's score as input and ret
     B: 80-89
     C: 70-79
     D: 60-69
-//     F: 0-59
+//  F: 0-59
 
 // ***/
 
-// let score = 50;
+let score = 50;
 
-// if(score >= 90 && score <= 100){
-//     console.log("your are great : A+")
-// }
-// else if(score >= 80 && score <= 89){
-//     console.log("Your Score : A")
-// }
-// else if(score >= 70 && score <= 79){
-//     console.log("Your Score : B")
-// }
-// else if(score >= 60 && score <= 69){
-//     console.log("Your Score : C")
-// }
-// else {
-//     console.log("Oh You are Fail")
-// // }
+if(score >= 90 && score <= 100){
+    console.log("your are great : A+")
+}
+else if(score >= 80 && score <= 89){
+    console.log("Your Score : A")
+}
+else if(score >= 70 && score <= 79){
+    console.log("Your Score : B")
+}
+else if(score >= 60 && score <= 69){
+    console.log("Your Score : C")
+}
+else {
+    console.log("Oh You are Fail")
+}
 
 // if you get more then 80 then inside your friend score.
 //     If your friend get more than 80. then go for a lunch.
@@ -182,42 +181,42 @@ Create a simple JavaScript program that takes a student's score as input and ret
 // Note:
 // use nested if-else-if-else;
 
-// let myScore = 85;
+let myScore = 85;
 
-// let friendScore = 75;
+let friendScore = 75;
 
-// if (myScore > 80) {
-//     if (friendScore > 80) {
-//         console.log("Go for a lunch");
-//     } else if (friendScore < 80 && friendScore >= 60) {
-//         console.log("Good luck next time");
-//     } else if (friendScore < 60 && friendScore >= 40) {
-//         console.log("Keep your friend's message unseen");
-//     } else {
-//         console.log("Block your friend");
-//     }
-// } else {
-//     console.log("Go to home and sleep and act sad");
-// }
-// let myScore = 80;
-// let fScore = 1000;
-// if(myScore >=80){
-//     if (fScore >= 80){
-//      console.log("Lunch")
-//     } else
-//     if(fScore >= 60 && fScore < 80){
-//      console.log("good luck next time")
-//     }else
-//     if(fScore >= 40 && fScore < 60){
-//      console.log("friend's message unseen")
-//     }
-//     else{
-//      console.log("block your friend")
-//     }
-// }
-// else{
-//     console.log("go to home and sleep and act sad")
-// }
+if (myScore > 80) {
+    if (friendScore > 80) {
+        console.log("Go for a lunch");
+    } else if (friendScore < 80 && friendScore >= 60) {
+        console.log("Good luck next time");
+    } else if (friendScore < 60 && friendScore >= 40) {
+        console.log("Keep your friend's message unseen");
+    } else {
+        console.log("Block your friend");
+    }
+} else {
+    console.log("Go to home and sleep and act sad");
+}
+let myScore = 80;
+let fScore = 1000;
+if(myScore >=80){
+    if (fScore >= 80){
+     console.log("Lunch")
+    } else
+    if(fScore >= 60 && fScore < 80){
+     console.log("good luck next time")
+    }else
+    if(fScore >= 40 && fScore < 60){
+     console.log("friend's message unseen")
+    }
+    else{
+     console.log("block your friend")
+    }
+}
+else{
+    console.log("go to home and sleep and act sad")
+}
 
 // you have two numbers in two variables, called: num1, num2
 
@@ -230,46 +229,46 @@ Create a simple JavaScript program that takes a student's score as input and ret
 
 // // let ;
 
-// let num1 = 50;
-// let num2 = 40;
-// let result;
+let num1 = 50;
+let num2 = 40;
+let result;
 
-// if(num1 > num2){
-//     result = num1 * 2;
-// } else {
-//     result = num1 + num2;
-// }
-// console.log(result);
+if(num1 > num2){
+    result = num1 * 2;
+} else {
+    result = num1 + num2;
+}
+console.log(result);
 
-// using ternary operator
+using ternary operator
 
-// let num1 = 30;
-// let num2 = 40;
-// let result = (num1 > num2) ? (num1 * 2) : (num1 + num2);
-// console.log(result);
+let num1 = 30;
+let num2 = 40;
+let result = (num1 > num2) ? (num1 * 2) : (num1 + num2);
+console.log(result);
 
-// let num1 = 30;
-// let num2 = 40;
-// if(num1 > num2){
-//     let result = num1 * 2;
-//     console.log(result)
-//     else if{
-//         let sum = num2 - num1;
-//         console.log(sum)
-//     }
-// }
+let num1 = 30;
+let num2 = 40;
+if(num1 > num2){
+    let result = num1 * 2;
+    console.log(result)
+    else if{
+        let sum = num2 - num1;
+        console.log(sum)
+    }
+}
 
-// let num1 = 40;
-// let num2 = 50;
+let num1 = 40;
+let num2 = 50;
 
-// let result;
+let result;
 
-// if (num1 > num2) {
-//   result = num1 * 2;
-// } else {
-//   result = num1 + num2;
-// }
-// console.log(result);
+if (num1 > num2) {
+  result = num1 * 2;
+} else {
+  result = num1 + num2;
+}
+console.log(result);
 
 /***
 
@@ -280,52 +279,30 @@ Ticket fare Calculator
     - Otherwise Regular ticket fare 800 tk
 */
 
-// let age = 69;
-// let isStudent = false;
-// let payment = 800;
+let age = 69;
+let isStudent = false;
+let payment = 800;
 
-// if(age < 10){
-//     payment = "free"
-// }else if(isStudent){
-//     payment = payment / 2;
-// }else if(age >= 60){
-//     payment = payment * 15 / 100;
-// }
-// console.log("You Pay:", payment)
-
-
+if(age < 10){
+    payment = "free"
+}else if(isStudent){
+    payment = payment / 2;
+}else if(age >= 60){
+    payment = payment * 15 / 100;
+}
+console.log("You Pay:", payment)
 
 
+let age = 15;
+let isStudent = false;
+let ticketFare = 800;
 
+if (age < 10) {
+    ticketFare = "free";
+} else if (isStudent) {
+    ticketFare = ticketFare * 0.5;
+} else if (age >= 60) {
+    ticketFare = ticketFare * 0.85;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// let age = 15;
-// let isStudent = false;
-// let ticketFare = 800;
-
-// if (age < 10) {
-//     ticketFare = "free";
-// } else if (isStudent) {
-//     ticketFare = ticketFare * 0.5;
-// } else if (age >= 60) {
-//     ticketFare = ticketFare * 0.85;
-// }
-
-// console.log("Ticket fare:", ticketFare);
+console.log("Ticket fare:", ticketFare);
